@@ -1,7 +1,7 @@
 # Project repair and verification report
 
 ## Project details supplied by the user
-- Student name: Muhammad
+- Student name: Muhammad Saad Marican
 - Student ID: 6805142018
 
 ## Repairs completed
