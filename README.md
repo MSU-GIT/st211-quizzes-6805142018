@@ -1,6 +1,6 @@
 # ST211 Automated Software Testing Coursework
 
-**Student:** Muhammad  
+**Student:** Muhammad Saad Marican
 **Student ID:** 6805142018
 
 This archive contains the root-level practice exercises, quizzes 01–07,
